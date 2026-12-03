@@ -1,20 +1,17 @@
-id: sparkles-open-dronelog
-name: Open DroneLog
+manifestVersion: 1
+id: "sparkles-open-dronelog"
+name: "Open DroneLog"
 version: "1.0.0"
-tagline: Analizador y cuadro de mando universal para logs de vuelo de drones
-description: >-
-  Una aplicación de alto rendimiento para organizar, analizar y visualizar de forma 
-  privada tus registros de vuelo de DJI y Litchi en un solo lugar. Incluye mapas 3D, 
-  gráficos de telemetría e informes avanzados.
-developer: arpanghosh8453
-website: https://opendronelog.com
+tagline: "Analizador de logs de drones"
+description: "Cuadro de mando para analizar registros de vuelo."
+developer: "arpanghosh8453"
+website: "https://opendronelog.com"
 dependencies: []
-repo: https://github.com/arpanghosh8453/open-dronelog
-support: https://github.com
+repo: "https://github.com"
+support: "https://github.com/issues"
 port: 4876
-icon: https://github.com
-gallery:
-  - https://github.com
-  - https://github.com
+icon: "https://github.com/raw/main/src-tauri/icons/icon.png"
+gallery: []
 path: ""
-default_storage_size: 1GB
+default_storage_size: "1GB"
+
