@@ -5,7 +5,7 @@ services:
     image: marcelonovaes/app-proxy:v1.0.0
     restart: on-failure
     ports:
-      - $APP_OPEN_DRONELOG_PORT:80
+      - $APP_SPARKLES_OPEN_DRONELOG_PORT:80
     depends_on:
       - web
     environment:
